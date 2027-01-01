@@ -11,7 +11,9 @@ Singapore-centric RegTech platform for regulatory intelligence, compliance surve
 A Singapore company pays S$125,000 to a Dubai counterparty. Two days later, S$115,000 arrives from London. What can a compliance practitioner reasonably conclude, and what evidence should the board ask for?
 
 ## Try the exercise
-Download this repository, extract it and open [site/index.html](site/index.html) in a browser. There are no dependencies, accounts or API keys. GitHub's source viewer shows the code.
+**[Open the interactive demo](https://sentinel-aegis-sg.netlify.app/)**
+
+For offline use, download this repository, extract it and open [site/index.html](site/index.html) in a browser. There are no dependencies, accounts or API keys. GitHub's source viewer shows the code.
 
 1. Select **Isolate return path** to inspect three of the six transfers.
 2. Open **Control review** and choose a response. Try closing on the route alone.

@@ -1,0 +1,1 @@
+© 2027 Adiputera Saadon. All rights reserved in original project materials. No open-source licence is granted for those materials. Third-party materials retain their respective rights and licences. The DM Sans licence is embedded in the HTML. This is an independent training prototype. No regulator endorsement is implied.

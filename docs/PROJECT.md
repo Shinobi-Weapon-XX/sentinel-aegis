@@ -6,6 +6,7 @@ The HTML file contains the Singapore skyline, DM Sans, a world map, six syntheti
 On 1 January 2027, scripted Chromium checks at 375 and 1440 pixels reconciled six transfers to S$583,000 and the three-leg return path to S$359,000. The exercise kept the enquiry open after an unsupported close, escalated on referral and reset its state. The sample escalation printed on one page. These are software checks with fictional data. Practitioner acceptance remains open.
 
 ## Release history
+- 6.0 adds a guided public regulatory desk with eight profiles, three fictional notices, a source outage exercise, impact scoring, an escalation queue and a separate printable regulatory brief. Chromium checks at 375 and 1440 pixels covered profile separation, feed restoration, mismatched controls, closure, reopening and both investigation scenarios.
 - 5.1 added a documented refund, a file review counter and an evidence-aware board brief. Both scenarios and all three choices passed scripted checks at 375 and 1440 pixels on 2 January 2027.
 - 4.6 introduced single-editor protection and recoverable drafts in the private prototype.
 - 4.7.1 added independent working and boardroom themes.

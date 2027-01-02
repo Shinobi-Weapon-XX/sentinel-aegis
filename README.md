@@ -1,4 +1,4 @@
-# Sentinel Aegis 5.1
+# Sentinel Aegis 6.0
 **A Singapore compliance investigation, from transaction monitoring to board oversight**  
 Portfolio edition · Fictional data
 
@@ -6,6 +6,11 @@ Singapore-centric RegTech platform for regulatory intelligence, compliance surve
 
 
 ![Sentinel Aegis and the Orchid SG transaction map](docs/overview.png)
+
+## Regulatory desk
+Choose **Start guided tour**, then switch among eight Singapore institution profiles. Explore fictional MAS and PDPC scenarios. Simulate a failure twice, restore the feed and confirm the sample comparison. Select **Impact** to test a control mapping and change scope, coverage, business impact, deadline or owner. Save a review, escalate it, simulate remediation and verify the sample evidence. **Board report** prepares a printable brief for the selected institution.
+
+The exercise adds half the gap score to five times impact and deadline points (0–25). High starts at 50 and Urgent at 75. These are illustrative weights. The notices do not describe actual regulatory requirements. Each profile has separate temporary state. No registration, credentials, private records or outbound alerts are involved.
 
 ## The decision
 A Singapore company pays S$125,000 to a Dubai counterparty. Two days later, S$115,000 arrives from London. What can a compliance practitioner reasonably conclude, and what evidence should the board ask for?
